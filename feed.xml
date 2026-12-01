@@ -1,51 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://augustdu.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://augustdu.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T01:19:03+00:00</updated><id>https://augustdu.github.io/feed.xml</id><title type="html">Dr. August Du</title><subtitle>Dr. Du&apos;s portfolio
-</subtitle><entry><title type="html">Why Do ERP Implementations Succeed or Fail? The Human Side of Digital Transformation in New Zealand’s Public Sector</title><link href="https://augustdu.github.io/blog/2026/erp-implementation-success-public-sector-nz/" rel="alternate" type="text/html" title="Why Do ERP Implementations Succeed or Fail? The Human Side of Digital Transformation in New Zealand’s Public Sector" /><published>2026-11-15T16:40:16+00:00</published><updated>2026-11-15T16:40:16+00:00</updated><id>https://augustdu.github.io/blog/2026/%09erp-implementation-success-public-sector-nz</id><content type="html" xml:base="https://augustdu.github.io/blog/2026/erp-implementation-success-public-sector-nz/"><![CDATA[<p>#</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://augustdu.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://augustdu.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T01:47:46+00:00</updated><id>https://augustdu.github.io/feed.xml</id><title type="html">Dr. August Du</title><subtitle>Dr. Du&apos;s portfolio
+</subtitle><entry><title type="html">Why Do ERP Implementations Succeed or Fail? The Human Side of Digital Transformation in New Zealand’s Public Sector</title><link href="https://augustdu.github.io/blog/2026/erp-implementation-success-public-sector-nz/" rel="alternate" type="text/html" title="Why Do ERP Implementations Succeed or Fail? The Human Side of Digital Transformation in New Zealand’s Public Sector" /><published>2026-11-15T16:40:16+00:00</published><updated>2026-11-15T16:40:16+00:00</updated><id>https://augustdu.github.io/blog/2026/erp-implementation-success-public-sector-nz</id><content type="html" xml:base="https://augustdu.github.io/blog/2026/erp-implementation-success-public-sector-nz/"><![CDATA[<p>#</p>
 
-<p>Governments around the world are investing heavily in digital transformation. From financial management and procurement to human resources and service delivery, Enterprise Resource Planning (ERP) systems promise to integrate fragmented operations, improve information sharing, strengthen decision-making and make public services more efficient.</p>
-
-<p>On paper, the benefits seem obvious—one integrated system, better data, streamlined processes and improved organisational performance.</p>
-
-<p>Yet there is a question that often receives less attention:</p>
+<p>Governments around the world are investing heavily in digital transformation. From financial management and procurement to human resources and service delivery, Enterprise Resource Planning (ERP) systems promise to integrate fragmented operations, improve information sharing, strengthen decision-making and make public services more efficient. On paper, the benefits seem obvious—one integrated system, better data, streamlined processes and improved organisational performance. Yet there is a question that often receives less attention:</p>
 
 <blockquote>
 If ERP systems are designed to improve organisational performance, why do some implementations struggle to deliver their expected benefits?
 </blockquote>
 
-<p>The answer might be less to do with the technology per se and more to do with the organisations that are going to be using it.</p>
-
-<p>We’ve recently looked at this question via <a href="https://www.emerald.com/tg/article-abstract/20/4/961/1341780/Navigating-the-public-sector-a-quantitative?redirectedFrom=fulltext">a quantitative study looking at the organisational factors that affect ERP implementation in the New Zealand public sector</a>. The study looked at four key success factors: senior management support, user training and education, organisational culture and change management maturity.</p>
-
-<p>The results do provide some useful insights into what actually does make digital transformation work.</p>
+<p>Trishan and I tried to answer that question via <a href="https://www.emerald.com/tg/article-abstract/20/4/961/1341780/Navigating-the-public-sector-a-quantitative?redirectedFrom=fulltext">a quantitative study looking at the organisational factors that affect ERP implementation in the New Zealand public sector</a>.The study looked at four key success factors: senior management support, user training and education, organisational culture and change management maturity. We found that the answer might be less to do with the technology per se and more to do with the organisations that are going to be using it.</p>
 
 <h2 id="1-leadership-matters-more-than-we-might-think">1. Leadership matters more than we might think</h2>
 
-<p>Of the four factors looked at, support from top management was by far the most significant predictor of a successful ERP implementation.</p>
+<p>Of all the four factors looked at, support from top management was by far the most significant predictor of a successful ERP implementation with a standardised regression coefficient as high as 0.542 (p &lt; 0.001), making leadership the most influential factor in the model.</p>
 
-<p>The standardised regression coefficient was β = 0.542 (p &lt; 0.001) making leadership the most influential factor in the model.</p>
+<p>Why does this matter? ERP implementation is almost never just an IT project. It almost invariably involves an organisation reviewing its processes, reworking them, reassigning responsibilities, bringing previously siloed departments together, and rethinking how people access and use information. It needs reflection and action, which will inevitably create changes.</p>
 
-<p>Why does this matter?</p>
+<p>These changes require more than just technical know-how. They require leadership.</p>
 
-<p>ERP implementation is almost never just an IT project. It almost invariably involves an organisation looking at its processes again, reworking them, reassigning responsibilities, bringing departments that have previously been siloed together and rethinking how people access and use information.</p>
-
-<p>These changes require more than just technical knowhow. They require leadership.</p>
-
-<p>Senior managers need to provide a clear strategic direction, ensure that adequate resources are available, communicate what is expected and stay actively involved through the implementation process.</p>
-
-<p>When leadership treat ERP as just another IT procurement exercise the organisation is in danger of missing the wider transformation that’s required to make it work.</p>
+<p>Senior managers need to provide a clear strategic direction, ensure that adequate resources are available, communicate what is expected and stay actively involved through the implementation process. Heaps of lesson-learnt stories show that when leadership treat ERP as just another IT procurement exercise, the organisation is in danger of missing the wider transformation that’s required to make it work.</p>
 
 <p>The lesson is straightforward: ERP transformation needs top-down ownership, not just technical responsibility from IT.</p>
 
 <h2 id="2-change-management-is-not-an-optional-extra">2. Change management is not an optional extra</h2>
 
-<p>Change management readiness was the second strongest predictor of ERP deployment success (β = 0.320, p &lt; 0.001).</p>
-
-<p>This reinforces the key point that the introduction of a new system does not in itself mean that the organisation is ready to change.</p>
-
-<p>Employees may well have to give up on the processes they are used to, learn new ways of working and take on different responsibilities. Departments may also have to re-think how they work together and share information.</p>
-
-<p>Without proper preparation, even a perfectly technically sound ERP system is going to run into resistance and implementation problems.</p>
-
-<p>Organisations therefore need to be ready for change before, during and after implementation.</p>
+<p>Change management readiness was the second strongest predictor of ERP deployment success (β = 0.320, p &lt; 0.001). This reinforces the key point that the introduction of a new system does not in itself mean that the organisation is ready to change. Employees may well have to give up on the processes they are used to, learn new ways of working and take on different responsibilities. Departments may also have to re-think how they work together and share information. Without proper preparation, even a perfectly technically sound ERP system is going to run into resistance and implementation problems. Organisations therefore need to be ready for change before, during and after implementation.</p>
 
 <p>This is about explaining why the change is needed, getting the people involved in the change, defining clear responsibilities and putting in place the support mechanisms to help people through the transition.</p>
 
@@ -53,87 +31,69 @@ If ERP systems are designed to improve organisational performance, why do some i
 
 <h2 id="3-training-should-go-beyond-showing-employees-how-to-use-the-system">3. Training should go beyond showing employees how to use the system</h2>
 
-<p>User training and education also showed a statistically significant positive relationship with ERP deployment success (β = 0.198, p &lt; 0.001).</p>
+<p>User training and education also showed a statistically significant positive relationship with ERP deployment success (β = 0.198, p &lt; 0.001). This may seem obvious, but there is a very important difference between giving system training and actually developing user capability. Employees need more than just a set of instructions on which buttons to click. They need to understand how the ERP system maps to their day to day job, how the new way of working will impact their work and how to use the information that the system will generate. A one off training session prior to implementation is unlikely to be sufficient.</p>
 
-<p>This may seem obvious, but there is a very important difference between giving system training and actually developing user capability.</p>
-
-<p>Employees need more than just a set of instructions on which buttons to click. They need to understand how the ERP system maps to their day to day job, how the new way of working will impact their work and how to use the information that the system will generate.</p>
-
-<p>A one off training session prior to implementation is unlikely to be sufficient.</p>
-
-<p>Training should be relevant to different user groups, practical, accessible and underpinned by opportunities for ongoing learning.</p>
-
-<p>Public sector organisations will often have staff with very different levels of digital capability and very different operational responsibilities. A more tailored approach to training can be of great benefit in this situation.</p>
+<p>As well, training should be relevant to different user groups, practical, accessible and underpinned by opportunities for ongoing learning. Public sector organisations will often have staff with very different levels of digital capability and very different operational responsibilities. A more tailored approach to training can be of great benefit in this situation.</p>
 
 <p>Ultimately, the objective should not simply be to teach employees to operate a system. It should be to help them work more effectively through it.</p>
 
 <h2 id="4-an-unexpected-finding-organisational-culture-was-not-a-significant-predictor">4. An unexpected finding: Organisational culture was not a significant predictor</h2>
 
-<p>Perhaps the most interesting finding was the one on organisational culture.</p>
+<p>Perhaps the most interesting finding was the one on organisational culture. Despite the vast amount of literature which underlines the importance of organisational culture in relation to technology adoption and organisational change, there was no statistically significant relationship found between organisational culture and ERP deployment (β = -0.024, p = 0.584).</p>
 
-<p>Despite the vast amount of literature which underlines the importance of organisational culture in relation to technology adoption and organisational change, there was no statistically significant relationship found between organisational culture and ERP deployment (β = -0.024, p = 0.584).</p>
-
-<p>This was unexpected.</p>
-
-<p>Does this mean that organisational culture doesn’t matter?</p>
+<p>This finding was a surprise to us. We thus ask: Does this mean that organisational culture doesn’t matter?</p>
 
 <p>Certainly not.</p>
 
-<p>A more careful interpretation of the findings is that the organisational culture dimensions measured in this study did not make a statistically significant independent contribution to the ERP deployment outcomes when the other variables were taken into account.</p>
+<p>A more careful interpretation of the findings is that the organisational culture dimensions measured in this study did not make a statistically significant independent contribution to the ERP deployment outcomes when the other variables were taken into account. Perhaps these might be the possible explanations:</p>
 
-<p>There are a number of possible explanations.</p>
-
-<p>Firstly leadership commitment and change management maturity are likely to have a more immediate and tangible impact on the ERP implementation.</p>
-
-<p>Secondly, culture can have an indirect influence on ERP implementation through leadership behaviour, employee engagement, the quality of the training and the level of organisational readiness.</p>
-
-<p>Thirdly the measurement of organisational culture may not have picked up the deeper institutional and cultural aspects that are relevant to the public sector in New Zealand.</p>
-
-<p>For example, future research could look at how bicultural governance, institutional values, organisational identity and public sector accountability all influence digital transformation.</p>
+<ul>
+  <li>
+    <p>Firstly, leadership commitment and change management maturity are likely to have a more immediate and tangible impact on the ERP implementation.</p>
+  </li>
+  <li>
+    <p>Secondly, culture can have an indirect influence on ERP implementation through leadership behaviour, employee engagement, the quality of the training and the level of organisational readiness.</p>
+  </li>
+  <li>
+    <p>Thirdly, the measurement of organisational culture may not have picked up the deeper institutional and cultural aspects that are relevant to the public sector in New Zealand. For example, future research could look at how bicultural governance, institutional values, organisational identity and public sector accountability all influence digital transformation.</p>
+  </li>
+</ul>
 
 <p>The finding should therefore not be taken as a reason to write culture off. It actually raises a very interesting question about the role of culture in ERP success and whether its contribution is anything other than a simple one.</p>
 
 <h2 id="what-does-this-mean-for-public-sector-organisations">What does this mean for public sector organisations?</h2>
 
-<p>The research serves as a reminder that successful digital transformation requires both technology and organisational capability.</p>
-
-<p>Based on the findings, three priorities deserve particular attention:</p>
+<p>The research serves as a reminder that successful digital transformation requires both technology and organisational capability. Based on the findings, three priorities deserve particular attention:</p>
 
 <ol>
-  <li>Treat ERP as a strategic organisational transformation.</li>
+  <li>
+    <p>Treat ERP as a strategic organisational transformation.</p>
+
+    <p>Senior management need to own the implementation, set the objectives and make sure there is sufficient resource and leadership attention available.</p>
+  </li>
+  <li>
+    <p>Invest in organisational readiness prior to implementation.</p>
+
+    <p>Change management should start prior to go-live. People need to understand why the change is happening, what their responsibilities are and how the new system will impact their work.</p>
+  </li>
+  <li>
+    <p>Emphasise continuous learning rather than one-off training.</p>
+
+    <p>Training should be tailored to the different job requirements, the levels of digital capability of the workforce and the practical needs of the workplace. Equally important is the provision of ongoing support after implementation.</p>
+  </li>
 </ol>
-
-<p>Senior management need to own the implementation, set the objectives and make sure there is sufficient resource and leadership attention available.</p>
-
-<ol>
-  <li>Invest in organisational readiness prior to implementation.</li>
-</ol>
-
-<p>Change management should start prior to go-live. People need to understand why the change is happening, what their responsibilities are and how the new system will impact their work.</p>
-
-<ol>
-  <li>Emphasise continuous learning rather than one-off training.</li>
-</ol>
-
-<p>Training should be tailored to the different job requirements, the levels of digital capability of the workforce and the practical needs of the workplace. Equally important is the provision of ongoing support after implementation.</p>
 
 <p>These priorities point to the fact that ERP success cannot be measured simply by whether the system has been installed on time and/or within budget. You also have to ask whether the system has in fact become embedded in the way the business actually works and whether the people who use it can actually use it.</p>
 
 <h2 id="a-final-thought-digital-transformation-starts-with-people">A final thought: Digital transformation starts with people</h2>
 
-<p>The study involved 155 valid questionnaire responses and looked at the relationships between four organisational factors and ERP deployment outcomes in the New Zealand public sector context.</p>
-
-<p>Although the findings are of course specific to the sample in the study and should not be taken as establishing universal causal relationships, they do provide useful empirical evidence with regard to the organisational aspects of ERP implementation.</p>
-
-<p>The overriding message is that technology enables effective management, it doesn’t replace it.</p>
-
-<p>Organisations can go down the route of buying a very sophisticated ERP platform, employing a team of experienced consultants and spending a fortune. The problem is that if you don’t have the right level of commitment from leadership, the right level of organisational readiness and the right kind of users then the benefits you’re expecting are likely to be completely unachieved.</p>
+<p>The study involved 155 valid questionnaire responses and looked at the relationships between four organisational factors and ERP deployment outcomes in the New Zealand public sector context. Although the findings are of course specific to the sample in the study and should not be taken as establishing universal causal relationships, they do provide useful empirical evidence with regard to the organisational aspects of ERP implementation. The overriding message is that technology enables effective management, it doesn’t replace it. Organisations can go down the route of buying a very sophisticated ERP platform, employing a team of experienced consultants and spending a fortune. The problem is that if you don’t have the right level of commitment from leadership, the right level of organisational readiness and the right kind of users then the benefits you’re expecting are likely to be completely unachieved.</p>
 
 <p>Perhaps the more important question for organisations planning their next digital transformation initiative is not simply:</p>
 <blockquote>
 Which ERP are we going to go with?
 </blockquote>
-<p>It is:</p>
+<p>It should be:</p>
 <blockquote>
 
 Are we organisationally ready to make it successful?
@@ -505,7 +465,7 @@ sequenceDiagram
 </code></pre></div></div>
 
 <div class="jekyll-diagrams diagrams mermaid">
-  <svg id="mermaid-1796087944428" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796087944428 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796087944428 .node circle,#mermaid-1796087944428 .node ellipse,#mermaid-1796087944428 .node polygon,#mermaid-1796087944428 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796087944428 .node.clickable{cursor:pointer}#mermaid-1796087944428 .arrowheadPath{fill:#333}#mermaid-1796087944428 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796087944428 .edgeLabel{background-color:#e8e8e8}#mermaid-1796087944428 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796087944428 .cluster text{fill:#333}#mermaid-1796087944428 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796087944428 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796087944428 text.actor{fill:#000;stroke:none}#mermaid-1796087944428 .actor-line{stroke:grey}#mermaid-1796087944428 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796087944428 .messageLine0,#mermaid-1796087944428 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796087944428 #arrowhead{fill:#333}#mermaid-1796087944428 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796087944428 .messageText{fill:#333;stroke:none}#mermaid-1796087944428 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796087944428 .labelText,#mermaid-1796087944428 .loopText{fill:#000;stroke:none}#mermaid-1796087944428 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796087944428 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796087944428 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796087944428 .section{stroke:none;opacity:.2}#mermaid-1796087944428 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796087944428 .section2{fill:#fff400}#mermaid-1796087944428 .section1,#mermaid-1796087944428 .section3{fill:#fff;opacity:.2}#mermaid-1796087944428 .sectionTitle0,#mermaid-1796087944428 .sectionTitle1,#mermaid-1796087944428 .sectionTitle2,#mermaid-1796087944428 .sectionTitle3{fill:#333}#mermaid-1796087944428 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796087944428 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796087944428 .grid path{stroke-width:0}#mermaid-1796087944428 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796087944428 .task{stroke-width:2}#mermaid-1796087944428 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796087944428 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796087944428 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796087944428 .taskText0,#mermaid-1796087944428 .taskText1,#mermaid-1796087944428 .taskText2,#mermaid-1796087944428 .taskText3{fill:#fff}#mermaid-1796087944428 .task0,#mermaid-1796087944428 .task1,#mermaid-1796087944428 .task2,#mermaid-1796087944428 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796087944428 .taskTextOutside0,#mermaid-1796087944428 .taskTextOutside1,#mermaid-1796087944428 .taskTextOutside2,#mermaid-1796087944428 .taskTextOutside3{fill:#000}#mermaid-1796087944428 .active0,#mermaid-1796087944428 .active1,#mermaid-1796087944428 .active2,#mermaid-1796087944428 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796087944428 .activeText0,#mermaid-1796087944428 .activeText1,#mermaid-1796087944428 .activeText2,#mermaid-1796087944428 .activeText3{fill:#000!important}#mermaid-1796087944428 .done0,#mermaid-1796087944428 .done1,#mermaid-1796087944428 .done2,#mermaid-1796087944428 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796087944428 .doneText0,#mermaid-1796087944428 .doneText1,#mermaid-1796087944428 .doneText2,#mermaid-1796087944428 .doneText3{fill:#000!important}#mermaid-1796087944428 .crit0,#mermaid-1796087944428 .crit1,#mermaid-1796087944428 .crit2,#mermaid-1796087944428 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796087944428 .activeCrit0,#mermaid-1796087944428 .activeCrit1,#mermaid-1796087944428 .activeCrit2,#mermaid-1796087944428 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796087944428 .doneCrit0,#mermaid-1796087944428 .doneCrit1,#mermaid-1796087944428 .doneCrit2,#mermaid-1796087944428 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796087944428 .activeCritText0,#mermaid-1796087944428 .activeCritText1,#mermaid-1796087944428 .activeCritText2,#mermaid-1796087944428 .activeCritText3,#mermaid-1796087944428 .doneCritText0,#mermaid-1796087944428 .doneCritText1,#mermaid-1796087944428 .doneCritText2,#mermaid-1796087944428 .doneCritText3{fill:#000!important}#mermaid-1796087944428 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796087944428 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796087944428 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796087944428 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796087944428 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796087944428 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796087944428 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796087944428 #compositionEnd,#mermaid-1796087944428 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796087944428 #aggregationEnd,#mermaid-1796087944428 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796087944428 #dependencyEnd,#mermaid-1796087944428 #dependencyStart,#mermaid-1796087944428 #extensionEnd,#mermaid-1796087944428 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796087944428 .branch-label,#mermaid-1796087944428 .commit-id,#mermaid-1796087944428 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796087944428 {
+  <svg id="mermaid-1796089667956" width="100%" xmlns="http://www.w3.org/2000/svg" height="100%" style="max-width:450px;" viewBox="-50 -10 450 231"><style>#mermaid-1796089667956 .label{font-family:trebuchet ms,verdana,arial;color:#333}#mermaid-1796089667956 .node circle,#mermaid-1796089667956 .node ellipse,#mermaid-1796089667956 .node polygon,#mermaid-1796089667956 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1796089667956 .node.clickable{cursor:pointer}#mermaid-1796089667956 .arrowheadPath{fill:#333}#mermaid-1796089667956 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1796089667956 .edgeLabel{background-color:#e8e8e8}#mermaid-1796089667956 .cluster rect{fill:#ffffde!important;stroke:#aa3!important;stroke-width:1px!important}#mermaid-1796089667956 .cluster text{fill:#333}#mermaid-1796089667956 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:trebuchet ms,verdana,arial;font-size:12px;background:#ffffde;border:1px solid #aa3;border-radius:2px;pointer-events:none;z-index:100}#mermaid-1796089667956 .actor{stroke:#ccf;fill:#ececff}#mermaid-1796089667956 text.actor{fill:#000;stroke:none}#mermaid-1796089667956 .actor-line{stroke:grey}#mermaid-1796089667956 .messageLine0{marker-end:"url(#arrowhead)"}#mermaid-1796089667956 .messageLine0,#mermaid-1796089667956 .messageLine1{stroke-width:1.5;stroke-dasharray:"2 2";stroke:#333}#mermaid-1796089667956 #arrowhead{fill:#333}#mermaid-1796089667956 #crosshead path{fill:#333!important;stroke:#333!important}#mermaid-1796089667956 .messageText{fill:#333;stroke:none}#mermaid-1796089667956 .labelBox{stroke:#ccf;fill:#ececff}#mermaid-1796089667956 .labelText,#mermaid-1796089667956 .loopText{fill:#000;stroke:none}#mermaid-1796089667956 .loopLine{stroke-width:2;stroke-dasharray:"2 2";marker-end:"url(#arrowhead)";stroke:#ccf}#mermaid-1796089667956 .note{stroke:#aa3;fill:#fff5ad}#mermaid-1796089667956 .noteText{fill:#000;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:14px}#mermaid-1796089667956 .section{stroke:none;opacity:.2}#mermaid-1796089667956 .section0{fill:rgba(102,102,255,.49)}#mermaid-1796089667956 .section2{fill:#fff400}#mermaid-1796089667956 .section1,#mermaid-1796089667956 .section3{fill:#fff;opacity:.2}#mermaid-1796089667956 .sectionTitle0,#mermaid-1796089667956 .sectionTitle1,#mermaid-1796089667956 .sectionTitle2,#mermaid-1796089667956 .sectionTitle3{fill:#333}#mermaid-1796089667956 .sectionTitle{text-anchor:start;font-size:11px;text-height:14px}#mermaid-1796089667956 .grid .tick{stroke:#d3d3d3;opacity:.3;shape-rendering:crispEdges}#mermaid-1796089667956 .grid path{stroke-width:0}#mermaid-1796089667956 .today{fill:none;stroke:red;stroke-width:2px}#mermaid-1796089667956 .task{stroke-width:2}#mermaid-1796089667956 .taskText{text-anchor:middle;font-size:11px}#mermaid-1796089667956 .taskTextOutsideRight{fill:#000;text-anchor:start;font-size:11px}#mermaid-1796089667956 .taskTextOutsideLeft{fill:#000;text-anchor:end;font-size:11px}#mermaid-1796089667956 .taskText0,#mermaid-1796089667956 .taskText1,#mermaid-1796089667956 .taskText2,#mermaid-1796089667956 .taskText3{fill:#fff}#mermaid-1796089667956 .task0,#mermaid-1796089667956 .task1,#mermaid-1796089667956 .task2,#mermaid-1796089667956 .task3{fill:#8a90dd;stroke:#534fbc}#mermaid-1796089667956 .taskTextOutside0,#mermaid-1796089667956 .taskTextOutside1,#mermaid-1796089667956 .taskTextOutside2,#mermaid-1796089667956 .taskTextOutside3{fill:#000}#mermaid-1796089667956 .active0,#mermaid-1796089667956 .active1,#mermaid-1796089667956 .active2,#mermaid-1796089667956 .active3{fill:#bfc7ff;stroke:#534fbc}#mermaid-1796089667956 .activeText0,#mermaid-1796089667956 .activeText1,#mermaid-1796089667956 .activeText2,#mermaid-1796089667956 .activeText3{fill:#000!important}#mermaid-1796089667956 .done0,#mermaid-1796089667956 .done1,#mermaid-1796089667956 .done2,#mermaid-1796089667956 .done3{stroke:grey;fill:#d3d3d3;stroke-width:2}#mermaid-1796089667956 .doneText0,#mermaid-1796089667956 .doneText1,#mermaid-1796089667956 .doneText2,#mermaid-1796089667956 .doneText3{fill:#000!important}#mermaid-1796089667956 .crit0,#mermaid-1796089667956 .crit1,#mermaid-1796089667956 .crit2,#mermaid-1796089667956 .crit3{stroke:#f88;fill:red;stroke-width:2}#mermaid-1796089667956 .activeCrit0,#mermaid-1796089667956 .activeCrit1,#mermaid-1796089667956 .activeCrit2,#mermaid-1796089667956 .activeCrit3{stroke:#f88;fill:#bfc7ff;stroke-width:2}#mermaid-1796089667956 .doneCrit0,#mermaid-1796089667956 .doneCrit1,#mermaid-1796089667956 .doneCrit2,#mermaid-1796089667956 .doneCrit3{stroke:#f88;fill:#d3d3d3;stroke-width:2;cursor:pointer;shape-rendering:crispEdges}#mermaid-1796089667956 .activeCritText0,#mermaid-1796089667956 .activeCritText1,#mermaid-1796089667956 .activeCritText2,#mermaid-1796089667956 .activeCritText3,#mermaid-1796089667956 .doneCritText0,#mermaid-1796089667956 .doneCritText1,#mermaid-1796089667956 .doneCritText2,#mermaid-1796089667956 .doneCritText3{fill:#000!important}#mermaid-1796089667956 .titleText{text-anchor:middle;font-size:18px;fill:#000}#mermaid-1796089667956 g.classGroup text{fill:#9370db;stroke:none;font-family:trebuchet ms,verdana,arial;font-size:10px}#mermaid-1796089667956 g.classGroup rect{fill:#ececff;stroke:#9370db}#mermaid-1796089667956 g.classGroup line{stroke:#9370db;stroke-width:1}#mermaid-1796089667956 .classLabel .box{stroke:none;stroke-width:0;fill:#ececff;opacity:.5}#mermaid-1796089667956 .classLabel .label{fill:#9370db;font-size:10px}#mermaid-1796089667956 .relation{stroke:#9370db;stroke-width:1;fill:none}#mermaid-1796089667956 #compositionEnd,#mermaid-1796089667956 #compositionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796089667956 #aggregationEnd,#mermaid-1796089667956 #aggregationStart{fill:#ececff;stroke:#9370db;stroke-width:1}#mermaid-1796089667956 #dependencyEnd,#mermaid-1796089667956 #dependencyStart,#mermaid-1796089667956 #extensionEnd,#mermaid-1796089667956 #extensionStart{fill:#9370db;stroke:#9370db;stroke-width:1}#mermaid-1796089667956 .branch-label,#mermaid-1796089667956 .commit-id,#mermaid-1796089667956 .commit-msg{fill:#d3d3d3;color:#d3d3d3}</style><style>#mermaid-1796089667956 {
     color: rgb(0, 0, 0);
     font: normal normal 400 normal 16px / normal "Times New Roman";
   }</style><g></g><g><line id="actor0" x1="75" y1="5" x2="75" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="0" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><line id="actor1" x1="275" y1="5" x2="275" y2="220" class="actor-line" stroke-width="0.5px" stroke="#999"></line><rect x="200" y="0" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="32.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g><defs><marker id="arrowhead" refX="5" refY="2" markerWidth="6" markerHeight="4" orient="auto"><path d="M 0,0 V 4 L6,2 Z"></path></marker></defs><defs><marker id="crosshead" markerWidth="15" markerHeight="8" orient="auto" refX="16" refY="4"><path fill="black" stroke="#000000" stroke-width="1px" d="M 9,2 V 6 L16,4 Z" style="stroke-dasharray: 0, 0;"></path><path fill="none" stroke="#000000" stroke-width="1px" d="M 0,1 L 6,7 M 6,1 L 0,7" style="stroke-dasharray: 0, 0;"></path></marker></defs><g><text x="175" y="93" class="messageText" style="text-anchor: middle;">Hello John, how are you?</text><line x1="275" y1="100" x2="75" y2="100" class="messageLine0" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="fill: none;"></line></g><g><text x="175" y="128" class="messageText" style="text-anchor: middle;">Great!</text><line x1="75" y1="135" x2="275" y2="135" class="messageLine1" stroke-width="2" stroke="black" marker-end="url(#arrowhead)" style="stroke-dasharray: 3, 3; fill: none;"></line></g><g><rect x="0" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="75" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="75" dy="0">John</tspan></text></g><g><rect x="200" y="155" fill="#eaeaea" stroke="#666" width="150" height="65" rx="3" ry="3" class="actor"></rect><text x="275" y="187.5" dominant-baseline="central" alignment-baseline="central" class="actor" style="text-anchor: middle;"><tspan x="275" dy="0">Alice</tspan></text></g></svg>
