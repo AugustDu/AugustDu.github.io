@@ -6,7 +6,6 @@ description: Technology alone does not transform organisations. People do.
 tags: ERP Implementation, Public Sector, New Zealand, Digital Transformation, Change Management, Top Management Support, User Training, Organisational Readiness, Organisational Culture, ERP Success Factors, Technology Adoption
 categories: Digital Transformation, Enterprise Systems (ERP), Public Sector Management, Management and Leadership, Research Supervision
 ---
-#
 
 Governments around the world are investing heavily in digital transformation. From financial management and procurement to human resources and service delivery, Enterprise Resource Planning (ERP) systems promise to integrate fragmented operations, improve information sharing, strengthen decision-making and make public services more efficient. On paper, the benefits seem obvious—one integrated system, better data, streamlined processes and improved organisational performance. Yet there is a question that often receives less attention:
 
