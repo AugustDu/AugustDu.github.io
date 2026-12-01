@@ -5,6 +5,11 @@ layout: default
 {%- assign year = page.date | date: "%Y" -%}
 {%- assign tags = page.tags | join: "" -%}
 {%- assign categories = page.categories | join: "" -%}
+{%- assign word_count = content | number_of_words -%}
+{%- assign reading_time = word_count | divided_by: 200.0 | ceil -%}
+{%- if reading_time < 1 -%}
+  {%- assign reading_time = 1 -%}
+{%- endif -%}
 
 {% if page._styles %}
 <!-- Page/Post style -->
@@ -17,10 +22,7 @@ layout: default
 
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-meta">{{ page.date | date: "%B %-d, %Y" }}{%- if page.author -%} • {{ page.author }}{%- endif -%}{%- if page.meta -%} • {{ page.meta }}{%- endif -%}</p>
-    <p class="post-tags">
-      <a href="{{ year | prepend: '/blog/' | prepend: site.baseurl}}"> <i class="fas fa-calendar fa-sm"></i> {{ year }} </a>
-    </p>
+    <p class="post-meta">{{ page.date | date: "%B %-d, %Y" }} &middot; {{ reading_time }} min read{% if page.author %} &middot; {{ page.author }}{% endif %}{% if page.meta %} &middot; {{ page.meta }}{% endif %}</p>
     <div class="a2a_kit a2a_kit_size_32 a2a_default_style"
          data-a2a-url="{{ page.url | absolute_url | escape }}"
          data-a2a-title="{{ page.title | escape }}">
@@ -42,22 +44,23 @@ layout: default
     <div id="markdown-content">
       {{ content }}
     </div>
-    {%- if tags != "" or categories != "" %}
     <p class="post-tags">
+      <a href="{{ year | prepend: '/blog/' | prepend: site.baseurl}}"><i class="fas fa-calendar fa-sm"></i> {{ year }}</a>
       {%- if tags != "" %}
+        &nbsp; &middot; &nbsp;
         {% for tag in page.tags -%}
         <a href="{{ tag | slugify | prepend: '/blog/tag/' | prepend: site.baseurl}}">
           <i class="fas fa-hashtag fa-sm"></i> {{ tag }}</a>&nbsp;
         {% endfor -%}
       {% endif %}
       {%- if categories != "" %}
+        &nbsp; &middot; &nbsp;
         {% for category in page.categories -%}
         <a href="{{ category | slugify | prepend: '/blog/category/' | prepend: site.baseurl}}">
           <i class="fas fa-tag fa-sm"></i> {{ category }}</a>&nbsp;
         {% endfor -%}
       {% endif %}
     </p>
-    {%- endif %}
   </article>
 
   {%- if site.related_blog_posts.enabled -%}
