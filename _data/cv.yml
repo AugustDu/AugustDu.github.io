@@ -1,44 +1,22 @@
-- title: General Information
+- title: Contact Information
   type: map
   contents:
     - name: Full Name
       value: Dr.August Du
 
-    - name: Languages
-      value: English, Chinese, Japanese
+    - name: Email
+      value: dr.AugustDu@gmail.com
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/augustdu/" target="_blank">https://www.linkedin.com/in/augustdu/</a>
+    - name: ORCID
+      value: <a href="https://orcid.org/0000-0002-0915-1556" target="_blank">https://orcid.org/0000-0002-0915-1556</a>
 
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD in Management Systems  
-      institution: The University of Waikato, Hamilton, New Zealand
-      year: 2012-2018
-      description:
-        - Thesis- <a href="https://hdl.handle.net/10289/12117" target="_blank">“The employment of knowledge visualisation to facilitate tacit knowledge sharing”</a>.
-        - Developed systemic frameworks to clarify complex operational knowledge, enhancing organizational learning, risk communication, and project team capability.
-        - The examiners described this work as “making a significant contribution to the field of knowledge management.”
 
-    - title: NZ Certificate in Adult and Tertiary Teaching – Level 5 
-      institution: Open Polytechnic of New Zealand
-      year: 2019-2020
-      description:
-        - Developed expertise in student-centred learning, andragogy, course design, assessment, and academic moderation.
-        - Applied theory to design effective, engaging learning solutions.
 
-    - title: Master of Engineering Project Management    
-      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
-      year: 2006-2010
-      description:
-        - Specialisation- Project Management, Process Optimisation, Risk Mitigation and System Integration.
-        - Applied project management & industrial engineering principles to large-scale aerospace projects.
-        - Developed expertise in systems management, workflow optimisation, and efficiency.
-
-    - title: Bachelor of Engineering
-      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
-      year: 1998-2002
-      description:
-        - Built a strong foundation in engineering principles, analytical problem-solving, & systems thinking.
-
+ - Professional Summary
+  type: text
+  contents: 
+    - Dr. August Du is a Senior Consultant and Lecturer with extensive experience in knowledge management, project management, and business operations. He has a strong academic background, holding a PhD in Management Systems, and has contributed to both research and teaching in higher education. Dr. Du has led numerous ERP and e-commerce implementation projects, facilitating business transformation for SMEs across various sectors. His expertise lies in bridging technical and managerial perspectives to enhance organizational learning and operational efficiency.     
 
 
 - title: Academic Experience
@@ -99,6 +77,58 @@
        - Applied structured methodologies and quality standards to ensure consistency, accuracy, and compliance across projects.
 
 
+- title: Education
+  type: time_table
+  contents:
+    - title: PhD in Management Systems  
+      institution: The University of Waikato, Hamilton, New Zealand
+      year: 2012-2018
+      description:
+        - Thesis- <a href="https://hdl.handle.net/10289/12117" target="_blank">“The employment of knowledge visualisation to facilitate tacit knowledge sharing”</a>.
+        - Developed systemic frameworks to clarify complex operational knowledge, enhancing organizational learning, risk communication, and project team capability.
+        - The examiners described this work as “making a significant contribution to the field of knowledge management.”
+
+    - title: NZ Certificate in Adult and Tertiary Teaching – Level 5 
+      institution: Open Polytechnic of New Zealand
+      year: 2019-2020
+      description:
+        - Developed expertise in student-centred learning, andragogy, course design, assessment, and academic moderation.
+        - Applied theory to design effective, engaging learning solutions.
+
+    - title: Master of Engineering Project Management    
+      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
+      year: 2006-2010
+      description:
+        - Specialisation- Project Management, Process Optimisation, Risk Mitigation and System Integration.
+        - Applied project management & industrial engineering principles to large-scale aerospace projects.
+        - Developed expertise in systems management, workflow optimisation, and efficiency.
+
+    - title: Bachelor of Engineering
+      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
+      year: 1998-2002
+      description:
+        - Built a strong foundation in engineering principles, analytical problem-solving, & systems thinking.
+
+- title: Publications
+  type: list
+  contents:
+    - <a href="https://hdl.handle.net/10289/12117" target="_blank">Du, A. (2018). The employment of knowledge visualisation to facilitate tacit knowledge sharing. PhD Thesis, The University of Waikato, Hamilton, New Zealand.</a>
+    - <a href="https://doi.org/10.1016/j.ijinfomgt.2020.102196" target="_blank">Du, A., & Du, J. (2020). Knowledge visualisation for tacit knowledge sharing in project teams: A systematic literature review. International Journal of Information Management, 52, 102196.</a>
+    - <a href="https://doi.org/10.1016/j.ijinfomgt.2021.102421" target="_blank">Du, A., & Du, J. (2021). Knowledge visualisation for tacit knowledge sharing in project teams: A conceptual framework and research agenda. International Journal of Information Management, 57, 102421.</a>
+    - <a href="https://doi.org/10.1016/j.jbusres.2022.01.014" target="_blank">Du, A., & Du, J. (2022). Knowledge visualisation for tacit knowledge sharing in project teams: An empirical study of the impact on team performance and innovation capability. Journal of Business Research, 139, 1-12.</a>
+
+
+- title: skills
+  type: list
+  contents:
+    - Project Management: Agile, Waterfall, Risk Management, Stakeholder Engagement, Change Management.
+    - Knowledge Management: Knowledge Visualisation, Knowledge Mapping, Tacit Knowledge Sharing, Organisational Learning.
+    - Business Operations: Process Optimisation, Supply Chain Management, ERP Implementation, E-commerce Solutions.
+    - Research Methodology: Qualitative Research, Quantitative Research, Mixed-Methods Research.
+    - Technical Skills: Microsoft Office Suite, Google Workspace, Moodle LMS, Microsoft Teams, Data Analysis Tools.
+
+
+
 
 - title: Academic Interests
   type: nested_list
@@ -123,3 +153,8 @@
   type: list
   contents:
     - <u>Hobbies:</u> Hiking, cycling, photography, and travel.
+
+- title: References
+  type: list
+  contents:
+    - Available upon request.
